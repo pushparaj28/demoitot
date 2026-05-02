@@ -144,7 +144,7 @@
     <section class="about section" id="about">
       <div class="container about-grid">
         <div class="about-image reveal">
-          <img src="/assets/images/img1.jpg" alt="Institute Campus Building" />
+          <img src="assets/images/img1.jpg" alt="Institute Campus Building" />
         </div>
         <div class="about-content reveal">
           <p class="section-tag">About IToT</p>
@@ -271,27 +271,72 @@
       </div>
     </section>
   
-    <section class="placements section" id="placements">
-      <div class="container">
+    <section class="placements section placements-showcase" id="placements">
+      <div class="placements-showcase-bg" aria-hidden="true"></div>
+      <div class="container placements-inner">
         <p class="section-tag center">Placements</p>
         <h2 class="section-title center">Trusted by Leading Recruiters</h2>
         <div class="grid placement-grid">
-          <article class="placement-card reveal"><h3>ABC Industries</h3><p>Technical apprentice hiring partner.</p></article>
-          <article class="placement-card reveal"><h3>NextGen Engineering</h3><p>Workshop and maintenance domain placements.</p></article>
-          <article class="placement-card reveal"><h3>CoolTech MRAC</h3><p>Air-conditioning and cooling systems careers.</p></article>
-          <article class="placement-card reveal"><h3>BuildRight Infra</h3><p>Civil and drafting trainees placement support.</p></article>
+          <article class="placement-card reveal">
+            <div class="placement-card-media">
+              <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=720&q=82" alt="Industrial manufacturing floor and precision machinery" width="720" height="480" loading="lazy" decoding="async" />
+            </div>
+            <div class="placement-card-body">
+              <h3>ABC Industries</h3>
+              <p>Technical apprentice hiring partner.</p>
+            </div>
+          </article>
+          <article class="placement-card reveal">
+            <div class="placement-card-media">
+              <img src="https://tse3.mm.bing.net/th/id/OIP.FTc_qev6lGWsyVPLrfcdngHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Engineering workshop with technicians and equipment" width="720" height="480" loading="lazy" decoding="async" />
+            </div>
+            <div class="placement-card-body">
+              <h3>NextGen Engineering</h3>
+              <p>Workshop and maintenance domain placements.</p>
+            </div>
+          </article>
+          <article class="placement-card reveal">
+            <div class="placement-card-media">
+              <img src="https://img.freepik.com/premium-photo/it-information-technology-wallpaper-hd-4k_7419-4535.jpg?w=20002" alt="HVAC technician servicing air conditioning equipment" width="720" height="480" loading="lazy" decoding="async" />
+            </div>
+            <div class="placement-card-body">
+              <h3>CoolTech MRAC</h3>
+              <p>Air-conditioning and cooling systems careers.</p>
+            </div>
+          </article>
+          <article class="placement-card reveal">
+            <div class="placement-card-media">
+              <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=720&q=82" alt="Construction site with structural steel and safety gear" width="720" height="480" loading="lazy" decoding="async" />
+            </div>
+            <div class="placement-card-body">
+              <h3>BuildRight Infra</h3>
+              <p>Civil and drafting trainees placement support.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact">
+    <section class="contact section contact-brand" id="contact">
+      <div class="contact-brand-deco" aria-hidden="true"></div>
       <div class="container contact-grid">
-        <div class="contact-info reveal">
-          <p class="section-tag">Contact Us</p>
-          <h2>Start Your Skill Journey With IToT</h2>
-          <p>Fill out the form and our team will guide you with course details, admissions process, and eligibility support.</p>
+        <div class="contact-info reveal contact-brand-panel">
+          <div class="contact-brand-row">
+            <img class="contact-brand-logo" src="assets/images/itot-logo.svg" alt="" width="52" height="52" />
+            <div>
+              <p class="section-tag">Contact Us</p>
+              <h2>Start Your Skill Journey With IToT</h2>
+            </div>
+          </div>
+          <p class="contact-brand-lead">Share your details and our admissions team will help with courses, eligibility, and next steps.</p>
+          <div class="contact-brand-meta">
+            <a class="contact-meta-link" href="mailto:info@itotlucknow.edu.in">info@itotlucknow.edu.in</a>
+            <span class="contact-meta-dot">·</span>
+            <span>IToT Campus, Lucknow, Uttar Pradesh</span>
+          </div>
+          <p class="contact-brand-tagline">IToT Lucknow — Shaping trainers, building tomorrow.</p>
         </div>
-        <form class="contact-form reveal" id="contactForm" novalidate>
+        <form class="contact-form reveal contact-form-brand" id="contactForm" novalidate>
           <div class="input-group">
             <label for="name">Name</label>
             <input id="name" name="name" type="text" placeholder="Enter your full name" required />
