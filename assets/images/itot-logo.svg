@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="IToT logo placeholder">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f3f8d"/>
+      <stop offset="100%" stop-color="#1f7dea"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="46" fill="url(#g2)" stroke="#c8dcff" stroke-width="2"/>
+  <circle cx="48" cy="48" r="30" fill="#ffffff"/>
+  <path d="M48 22l7 14h16l-12 9 5 15-16-10-16 10 5-15-12-9h16z" fill="#24a54f"/>
+  <text x="48" y="86" text-anchor="middle" font-size="10" font-family="Arial, sans-serif" fill="#ffffff">IToT</text>
+</svg>

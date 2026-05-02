@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Institute of Training of Trainers (IToT), Lucknow - Professional, modern, and industry-focused training institute website." />
+  <title>IToT Lucknow | Building Skilled Trainers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-top container">
+      <a class="brand brand-stacked" href="index.html">
+        <span class="brand-logo"><img src="assets/images/itot-logo.svg" alt="IToT Logo" /></span>
+        <span class="brand-text-wrap">
+          <span class="brand-title">THE INSTITUTE OF TRAINING OF TRAINERS (IToT)</span>
+          <span class="brand-subtitle">Lucknow | Shaping Trainers, Building Tomorrow</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="navbar container">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="pages/about/index.html">About Us</a></li>
+        <li><a href="pages/academics/index.html">Academics</a></li>
+        <li class="dropdown">
+          <button class="dropdown-toggle" aria-expanded="false">Courses</button>
+          <ul class="dropdown-menu">
+            <li><a href="pages/academics/index.html#csa">CSA</a></li>
+            <li><a href="pages/academics/index.html#chnm">CHNM</a></li>
+            <li><a href="pages/academics/index.html#electrician">Electrician</a></li>
+            <li><a href="pages/academics/index.html#fitter">Fitter</a></li>
+            <li><a href="pages/academics/index.html#mrac">MRAC</a></li>
+            <li><a href="pages/academics/index.html#sewing-technology">Sewing Technology</a></li>
+            <li><a href="pages/academics/index.html#draughtsman-civil">Draughtsman (Civil)</a></li>
+            <li><a href="pages/academics/index.html#draughtsman-mechanical">Draughtsman (Mechanical)</a></li>
+          </ul>
+        </li>
+        <li><a href="pages/admissions/index.html">Admissions</a></li>
+        <li><a href="pages/placements/index.html">Placements</a></li>
+        <li><a href="pages/campus/index.html">Campus Life</a></li>
+        <li><a href="pages/gallery/index.html">Gallery</a></li>
+        <li><a href="pages/contact/index.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="slider" id="heroSlider">
+        <div class="slide active" style="background-image: url('assets/images/img1.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content container">
+            <h1>Building Skills. Transforming Futures.</h1>
+            <p>Empowering trainers with practical knowledge, industry exposure, and modern learning infrastructure.</p>
+            <div class="hero-buttons">
+              <a href="pages/admissions/index.html" class="btn btn-primary">Apply Now</a>
+              <a href="#courses" class="btn btn-secondary">Explore Courses</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assets/images/img2.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content container">
+            <h1>Future-Ready Academic Environment</h1>
+            <p>Modern labs, learner-first teaching, and guided mentorship for every trainee.</p>
+            <div class="hero-buttons">
+              <a href="pages/academics/index.html" class="btn btn-primary">Our Academics</a>
+              <a href="pages/campus/index.html" class="btn btn-secondary">Campus Tour</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assets/images/img3.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content container">
+            <h1>Hands-On Skill Development</h1>
+            <p>Course modules designed with workshop practice, projects, and employability outcomes.</p>
+            <div class="hero-buttons">
+              <a href="pages/gallery/index.html" class="btn btn-primary">View Gallery</a>
+              <a href="#contact" class="btn btn-secondary">Get Guidance</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assets/images/img4.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content container">
+            <h1>Placement-Oriented Training Culture</h1>
+            <p>Industry partnerships, soft-skills coaching, and dedicated placement support.</p>
+            <div class="hero-buttons">
+              <a href="pages/placements/index.html" class="btn btn-primary">Placement Cell</a>
+              <a href="pages/contact/index.html" class="btn btn-secondary">Contact Team</a>
+            </div>
+          </div>
+        </div>
+        <div class="slide" style="background-image: url('assets/images/img5.jpg');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content container">
+            <h1>Inclusive, Professional, Aspirational</h1>
+            <p>A unique blend of public mission and modern startup-style learning excellence.</p>
+            <div class="hero-buttons">
+              <a href="pages/about/index.html" class="btn btn-primary">Know IToT</a>
+              <a href="#stats" class="btn btn-secondary">View Highlights</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-arrow prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+      <button class="slider-arrow next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+      <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <section class="stats section" id="stats">
+      <div class="container grid stats-grid">
+        <article class="stat-card reveal">
+          <h3 data-counter="2000">0</h3>
+          <p>Trainees Certified</p>
+        </article>
+        <article class="stat-card reveal">
+          <h3 data-counter="150">0</h3>
+          <p>Industry Partners</p>
+        </article>
+        <article class="stat-card reveal">
+          <h3 data-counter="96">0</h3>
+          <p>Placement Assistance %</p>
+        </article>
+        <article class="stat-card reveal">
+          <h3 data-counter="12">0</h3>
+          <p>Specialized Trades</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img src="/assets/images/img1.jpg" alt="Institute Campus Building" />
+        </div>
+        <div class="about-content reveal">
+          <p class="section-tag">About IToT</p>
+          <h2>Developing High-Impact Trainers For National Growth</h2>
+          <p>
+            The Institute of Training of Trainers (IToT), Lucknow, focuses on building technically strong, pedagogically sound, and industry-ready trainers.
+            Our mission is to elevate vocational education quality through practical skill development and progressive learning standards.
+          </p>
+          <a href="pages/about/index.html" class="btn btn-primary">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses section" id="courses">
+      <div class="container">
+        <p class="section-tag center">Courses</p>
+        <h2 class="section-title center">Future-Focused Trades & Programs</h2>
+        <div class="grid course-grid">
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/csa.jpg" alt="CSA trade" />
+                <h3>CSA</h3>
+                <p>Computer software and office automation foundations.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>CSA</h3>
+                <p>Computer software, digital office tools, and documentation workflows for modern workplaces.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/chnm.jpg" alt="CHNM trade" />
+                <h3>CHNM</h3>
+                <p>Computer hardware and network maintenance specialization.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>CHNM</h3>
+                <p>Computer hardware servicing, networking basics, system installation, and troubleshooting.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/electrician.jpg" alt="Electrician trade" />
+                <h3>Electrician</h3>
+                <p>Electrical systems, wiring, safety, and practical diagnostics.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>Electrician</h3>
+                <p>Electrical wiring, panel installation, safety standards, fault finding, and maintenance skills.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/fitter.jpg" alt="Fitter trade" />
+                <h3>Fitter</h3>
+                <p>Machine fitting, workshop tools, fabrication, and precision work.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>Fitter</h3>
+                <p>Machine fitting, metal joining, workshop measurement tools, and precision assembly practice.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/mrac.jpg" alt="MRAC trade" />
+                <h3>MRAC</h3>
+                <p>Modern refrigeration and air-conditioning service skills.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>MRAC</h3>
+                <p>Refrigeration cycle, AC servicing, gas charging, preventive maintenance, and diagnostics.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/sewing-technology.jpg" alt="Sewing Technology trade" />
+                <h3>Sewing Technology</h3>
+                <p>Pattern making, machine handling, and apparel production.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>Sewing Technology</h3>
+                <p>Pattern drafting, cutting, machine operation, garment finishing, and apparel quality checks.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/draughtsman-civil.jpg" alt="Draughtsman Civil trade" />
+                <h3>Draughtsman (Civil)</h3>
+                <p>Technical drawings, CAD basics, and civil design layouts.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>Draughtsman (Civil)</h3>
+                <p>Building plans, structural details, CAD drafting, and construction drawing standards.</p>
+              </div>
+            </div>
+          </article>
+          <article class="course-card reveal" data-course-card>
+            <div class="course-card-inner">
+              <div class="course-face course-card-front">
+                <img class="course-image" src="assets/images/draughtsman-mechanical.jpg" alt="Draughtsman Mechanical trade" />
+                <h3>Draughtsman (Mechanical)</h3>
+                <p>Mechanical drafting, projection, and design detailing.</p>
+              </div>
+              <div class="course-face course-card-back">
+                <h3>Draughtsman (Mechanical)</h3>
+                <p>Machine drawing, orthographic views, tolerance basics, and production-ready technical drafting.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  
+    <section class="placements section" id="placements">
+      <div class="container">
+        <p class="section-tag center">Placements</p>
+        <h2 class="section-title center">Trusted by Leading Recruiters</h2>
+        <div class="grid placement-grid">
+          <article class="placement-card reveal"><h3>ABC Industries</h3><p>Technical apprentice hiring partner.</p></article>
+          <article class="placement-card reveal"><h3>NextGen Engineering</h3><p>Workshop and maintenance domain placements.</p></article>
+          <article class="placement-card reveal"><h3>CoolTech MRAC</h3><p>Air-conditioning and cooling systems careers.</p></article>
+          <article class="placement-card reveal"><h3>BuildRight Infra</h3><p>Civil and drafting trainees placement support.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-tag">Contact Us</p>
+          <h2>Start Your Skill Journey With IToT</h2>
+          <p>Fill out the form and our team will guide you with course details, admissions process, and eligibility support.</p>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="input-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your full name" required />
+            <small class="error-text"></small>
+          </div>
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <small class="error-text"></small>
+          </div>
+          <div class="input-group">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" required />
+            <small class="error-text"></small>
+          </div>
+          <div class="input-group">
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+              <option value="">Select a course</option>
+              <option>CSA</option>
+              <option>CHNM</option>
+              <option>Electrician</option>
+              <option>Fitter</option>
+              <option>MRAC</option>
+              <option>Sewing Technology</option>
+              <option>Draughtsman (Civil)</option>
+              <option>Draughtsman (Mechanical)</option>
+            </select>
+            <small class="error-text"></small>
+          </div>
+          <div class="input-group full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your query..." required></textarea>
+            <small class="error-text"></small>
+          </div>
+          <button type="submit" class="btn btn-primary full">Submit Enquiry</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>IToT Lucknow</h3>
+        <p>Building competent trainers for a stronger, skilled, and self-reliant India.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="pages/about/index.html">About</a></li>
+          <li><a href="pages/academics/index.html">Academics</a></li>
+          <li><a href="pages/admissions/index.html">Admissions</a></li>
+          <li><a href="pages/contact/index.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Courses</h4>
+        <ul>
+          <li>CSA</li>
+          <li>CHNM</li>
+          <li>Electrician</li>
+          <li>MRAC</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Address</h4>
+        <p>IToT Campus, Lucknow, Uttar Pradesh</p>
+        <p>Email: info@itotlucknow.edu.in</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 The Institute of Training of Trainers, Lucknow. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>
